@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T13:48:09.758Z",
+ "generatedAt": "2026-12-17T08:37:35.467Z",
  "source": "bds.hcp.ma",
  "count": 815,
  "datasets": [
@@ -5839,7 +5839,7 @@
    "freq": "annual",
    "unit": "Milliers d'hectares",
    "first": "2014-2015",
-   "last": "2023-2024",
+   "last": "2024-2025",
    "dims": [
     {
      "name": "Régions et provinces",
@@ -5851,8 +5851,8 @@
     }
    ],
    "rows": 312,
-   "kb": 20,
-   "modified": "2026-11-17T14:06:37.882Z"
+   "kb": 21,
+   "modified": "2026-12-16T14:09:23.306Z"
   },
   {
    "id": "data_i4344",
@@ -5865,7 +5865,7 @@
    "freq": "annual",
    "unit": "En milliers d'hectares",
    "first": "2014-2015",
-   "last": "2023-2024",
+   "last": "2024-2025",
    "dims": [
     {
      "name": "Régions et Provinces",
@@ -5877,8 +5877,8 @@
     }
    ],
    "rows": 268,
-   "kb": 16,
-   "modified": "2026-11-18T14:59:57.354Z"
+   "kb": 17,
+   "modified": "2026-12-16T14:22:06.847Z"
   },
   {
    "id": "data_i455",
@@ -17947,11 +17947,11 @@
    "freq": "annual",
    "unit": "MILLIERS",
    "first": "1970",
-   "last": "2024",
+   "last": "2025",
    "dims": [],
    "rows": 1,
    "kb": 2,
-   "modified": "2026-03-30T14:31:25.085Z"
+   "modified": "2026-12-16T15:06:32.793Z"
   },
   {
    "id": "data_i775",
@@ -18246,11 +18246,11 @@
    "freq": "annual",
    "unit": "MILLIERS DE TONNES",
    "first": "1973",
-   "last": "2024",
+   "last": "2025",
    "dims": [],
    "rows": 1,
    "kb": 2,
-   "modified": "2026-03-30T14:26:01.238Z"
+   "modified": "2026-12-16T15:00:24.508Z"
   },
   {
    "id": "data_i1706",
@@ -18263,11 +18263,11 @@
    "freq": "annual",
    "unit": "MILLIERS DE TONNES",
    "first": "1970",
-   "last": "2024",
+   "last": "2025",
    "dims": [],
    "rows": 1,
    "kb": 2,
-   "modified": "2026-03-30T14:00:58.173Z"
+   "modified": "2026-12-16T15:02:21.602Z"
   },
   {
    "id": "data_i738",
@@ -18341,11 +18341,11 @@
    "freq": "annual",
    "unit": "MILLIONS DE TONNES-KM",
    "first": "1970",
-   "last": "2024",
+   "last": "2025",
    "dims": [],
    "rows": 1,
    "kb": 2,
-   "modified": "2026-03-30T14:21:37.997Z"
+   "modified": "2026-12-16T14:58:38.761Z"
   },
   {
    "id": "data_i1708",
@@ -18358,11 +18358,11 @@
    "freq": "annual",
    "unit": "MILLIONS DE TONNES-KM",
    "first": "1970",
-   "last": "2024",
+   "last": "2025",
    "dims": [],
    "rows": 1,
    "kb": 2,
-   "modified": "2026-03-30T14:09:59.017Z"
+   "modified": "2026-12-16T14:56:53.306Z"
   },
   {
    "id": "data_i773",

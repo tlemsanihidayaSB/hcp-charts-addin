@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 815/815 indicateurs actualisés
 
-Généré le 2026-12-16T13:48:09.760Z · 815 au total dans le catalogue
+Généré le 2026-12-17T08:37:35.471Z · 815 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -146,8 +146,8 @@ Généré le 2026-12-16T13:48:09.760Z · 815 au total dans le catalogue
 | ✅ | I654 | Nombre de lits dans les établissements touristiques | 1972 → 2025 | 355 séries · 94 Ko |
 | ✅ | I1284 | Nuités touristiques réalisées selon la nationalité | 2005 → 2024 | 15 séries · 3 Ko |
 | ✅ | I1283 | Nuités touristiques réalisées selon le Type de tourisme et le Type d'établissement touristique classé | 1978 → 2024 | 46 séries · 16 Ko |
-| ✅ | I4343 | Superficie cultivée des principales céréales par région et province (ou préfecture) | 2014-2015 → 2023-2024 | 312 séries · 20 Ko |
-| ✅ | I4344 | Superficie cultivée des principales légumineuses par région et province (ou préfecture) | 2014-2015 → 2023-2024 | 268 séries · 16 Ko |
+| ✅ | I4343 | Superficie cultivée des principales céréales par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 312 séries · 21 Ko |
+| ✅ | I4344 | Superficie cultivée des principales légumineuses par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 268 séries · 17 Ko |
 | ✅ | I4521 | Evolution de la superficie des cultures maraîchères de saison | 2013-2014 → 2023-2024 | 32 séries · 4 Ko |
 | ✅ | I4483 | Evolution de la superficie fruitière | 2013-2014 → 2023-2024 | 26 séries · 3 Ko |
 | ✅ | I4481 | Evolution de la superficie des agrumes | 2013-2014 → 2023-2024 | 11 séries · 2 Ko |
@@ -703,12 +703,12 @@ Généré le 2026-12-16T13:48:09.760Z · 815 au total dans le catalogue
 | ✅ | I787 | Recettes des phosphates transportés par l'ONCF | 1973 → 1981 | 1 séries · 1 Ko |
 | ✅ | I773 | Voyageurs-Kilomètres de l'ONCF | 1970 → 2024 | 1 séries · 2 Ko |
 | ✅ | I785 | Tonnes- kilomètres   transportés par l'ONCF | 1973 → 2024 | 1 séries · 2 Ko |
-| ✅ | I1708 | Tonnes-kilometres,de marchandises, réalisées par ONCF | 1970 → 2024 | 1 séries · 2 Ko |
-| ✅ | I1707 | Tonnes-kilomètres des services réalisés par ONCF | 1970 → 2024 | 1 séries · 2 Ko |
-| ✅ | I786 | Tonnage des phosphates transportés par l'ONCF | 1973 → 2024 | 1 séries · 2 Ko |
-| ✅ | I1706 | Tonnage des services réalisés par ONCF | 1970 → 2024 | 1 séries · 2 Ko |
+| ✅ | I1708 | Tonnes-kilometres,de marchandises, réalisées par ONCF | 1970 → 2025 | 1 séries · 2 Ko |
+| ✅ | I1707 | Tonnes-kilomètres des services réalisés par ONCF | 1970 → 2025 | 1 séries · 2 Ko |
+| ✅ | I786 | Tonnage des phosphates transportés par l'ONCF | 1973 → 2025 | 1 séries · 2 Ko |
+| ✅ | I1706 | Tonnage des services réalisés par ONCF | 1970 → 2025 | 1 séries · 2 Ko |
 | ✅ | I1704 | Tonnage des marchandises transportées par ONCF | 1970 → 2024 | 1 séries · 2 Ko |
-| ✅ | I774 | Nombre de wagons couverts chargés par l'ONCF | 1970 → 2024 | 1 séries · 2 Ko |
+| ✅ | I774 | Nombre de wagons couverts chargés par l'ONCF | 1970 → 2025 | 1 séries · 2 Ko |
 | ✅ | I772 | Nombre de voyageurs transportés par l'ONCF | 1970 → 2024 | 1 séries · 2 Ko |
 | ✅ | I789 | Quantité des marchandises déchargées dans les ports marocains (ANP) | 2005 → 2024 | 5 séries · 2 Ko |
 | ✅ | I790 | Quantité de marchandises chargées dans les ports marocains (ANP) | 2005 → 2024 | 5 séries · 2 Ko |
