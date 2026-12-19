@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 815/815 indicateurs actualisés
 
-Généré le 2026-12-18T08:24:39.408Z · 815 au total dans le catalogue
+Généré le 2026-12-19T08:01:06.747Z · 815 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -148,12 +148,12 @@ Généré le 2026-12-18T08:24:39.408Z · 815 au total dans le catalogue
 | ✅ | I1283 | Nuités touristiques réalisées selon le Type de tourisme et le Type d'établissement touristique classé | 1978 → 2024 | 46 séries · 16 Ko |
 | ✅ | I4343 | Superficie cultivée des principales céréales par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 312 séries · 21 Ko |
 | ✅ | I4344 | Superficie cultivée des principales légumineuses par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 268 séries · 17 Ko |
-| ✅ | I4521 | Evolution de la superficie des cultures maraîchères de saison | 2013-2014 → 2023-2024 | 32 séries · 4 Ko |
+| ✅ | I4521 | Evolution de la superficie des cultures maraîchères de saison | 2013-2014 → 2024-2025 | 32 séries · 4 Ko |
 | ✅ | I4483 | Evolution de la superficie fruitière | 2013-2014 → 2023-2024 | 26 séries · 3 Ko |
 | ✅ | I4481 | Evolution de la superficie des agrumes | 2013-2014 → 2023-2024 | 11 séries · 2 Ko |
 | ✅ | I480 | Superficie cultivée des cultures fourragères | 1970-1971 → 2023-2024 | 1 séries · 3 Ko |
 | ✅ | I463 | Superficie laissée en jachère | 1970-1971 → 2016-2017 | 1 séries · 3 Ko |
-| ✅ | I457 | Superficie agricole utile | 1978-1979 → 2023-2024 | 1 séries · 2 Ko |
+| ✅ | I457 | Superficie agricole utile | 1978-1979 → 2024-2025 | 1 séries · 2 Ko |
 | ✅ | I460 | Superficie cultivée des cultures en sous-étages | 1970-1971 → 2016-2017 | 1 séries · 3 Ko |
 | ✅ | I455 | Superficie des plantations denses | 1971 → 2024 | 6 séries · 4 Ko |
 | ✅ | I4341 | Production des principales céréales par région et province (ou préfecture) | 2014-2015 → 2023-2024 | 312 séries · 22 Ko |
@@ -719,8 +719,8 @@ Généré le 2026-12-18T08:24:39.408Z · 815 au total dans le catalogue
 | ✅ | I1715 | mouvements non commerciaux des avions | 2004 → 2025 | 18 séries · 3 Ko |
 | ✅ | I1714 | Total des Mouvements des avions | 2004 → 2025 | 18 séries · 3 Ko |
 | ✅ | I1712 | Nombre de voyageurs | 2004 → 2025 | 18 séries · 4 Ko |
-| ✅ | I1711 | Nombre de voyageurs (Trafic commercial) | 2004 → 2024 | 72 séries · 12 Ko |
-| ✅ | I1710 | Nombre de voyageurs (trafic non commercial) | 2004 → 2024 | 18 séries · 3 Ko |
+| ✅ | I1711 | Nombre de voyageurs (Trafic commercial) | 2004 → 2025 | 72 séries · 12 Ko |
+| ✅ | I1710 | Nombre de voyageurs (trafic non commercial) | 2004 → 2025 | 18 séries · 3 Ko |
 | ✅ | I750 | Passagers-kilomètres réalisés par la flotte de Royal Air Maroc | 1970 → 2013 | 1 séries · 2 Ko |
 | ✅ | I748 | Sièges-kilomètres offertes par la flotte de Royal Air Maroc | 1970 → 2013 | 1 séries · 2 Ko |
 | ✅ | I752 | Tonnes- kilomètres réalisés par la flotte de Royal Air Maroc | 1970 → 2013 | 1 séries · 2 Ko |
@@ -744,12 +744,12 @@ Généré le 2026-12-18T08:24:39.408Z · 815 au total dans le catalogue
 | ✅ | I712 | Nombre de communications téléphoniques enregistrées au compteur | 1970 → 2009 | 1 séries · 1 Ko |
 | ✅ | I720 | Nombre de résiliations téléphoniques | 1970 → 2009 | 1 séries · 1 Ko |
 | ✅ | I719 | Nombre d'installations téléphoniques | 1970 → 2009 | 1 séries · 1 Ko |
-| ✅ | I1321 | Nombre d'abonnées au téléphonie fixe | 1997 → 2024 | 1 séries · 1 Ko |
+| ✅ | I1321 | Nombre d'abonnées au téléphonie fixe | 1997 → 2025 | 1 séries · 1 Ko |
 | ✅ | I1323 | Evolution du chiffre d'affaires des opérateurs de télécommunications au Maroc | 1997 → 2024 | 7 séries · 2 Ko |
 | ✅ | I676 | Nombre d'abonnés aux réseaux de transmission de données RNIS | 1997 → 2013 | 1 séries · 1 Ko |
 | ✅ | I5083 | Équipement en Téléphonie Mobile par Genre(Individus agés de 5 ans et plus) | 2016 → 2024 | 2 séries · 1 Ko |
 | ✅ | I675 | Nombre d'abonnées au téléphonie mobile | 1997 → 2024 | 3 séries · 2 Ko |
-| ✅ | I673 | Nombre de lignes téléphoniques pour cent habitants | 1997 → 2024 | 3 séries · 2 Ko |
+| ✅ | I673 | Nombre de lignes téléphoniques pour cent habitants | 1997 → 2025 | 3 séries · 2 Ko |
 | ✅ | I4384 | Possession d'un téléphone par milieu | 2010 → 2024 | 9 séries · 2 Ko |
 | ✅ | I679 | Nombre d'abonnés à l'Internet | 1997 → 2025 | 1 séries · 1 Ko |
 | ✅ | I678 | Nombre estimé des utilisateurs de l'Internet | 1997 → 2025 | 1 séries · 1 Ko |

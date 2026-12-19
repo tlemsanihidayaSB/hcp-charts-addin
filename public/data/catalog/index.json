@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T08:24:39.406Z",
+ "generatedAt": "2026-12-19T08:01:06.745Z",
  "source": "bds.hcp.ma",
  "count": 815,
  "datasets": [
@@ -5466,7 +5466,7 @@
    "freq": "annual",
    "unit": "hectare",
    "first": "2013-2014",
-   "last": "2023-2024",
+   "last": "2024-2025",
    "dims": [
     {
      "name": "Maraîchage de saison",
@@ -5475,7 +5475,7 @@
    ],
    "rows": 32,
    "kb": 4,
-   "modified": "2026-11-11T12:58:04.114Z"
+   "modified": "2026-12-18T17:05:42.130Z"
   },
   {
    "id": "data_i4483",
@@ -5788,11 +5788,11 @@
    "freq": "annual",
    "unit": "MILLIERS DE HA",
    "first": "1978-1979",
-   "last": "2023-2024",
+   "last": "2024-2025",
    "dims": [],
    "rows": 1,
    "kb": 2,
-   "modified": "2026-11-20T14:06:26.270Z"
+   "modified": "2026-12-18T10:53:17.937Z"
   },
   {
    "id": "data_i460",
@@ -16928,11 +16928,11 @@
    "freq": "annual",
    "unit": "NOMBRE",
    "first": "1997",
-   "last": "2024",
+   "last": "2025",
    "dims": [],
    "rows": 1,
    "kb": 1,
-   "modified": "2026-04-01T12:21:11.607Z"
+   "modified": "2026-12-18T18:26:05.063Z"
   },
   {
    "id": "data_i675",
@@ -17020,7 +17020,7 @@
    "freq": "annual",
    "unit": "NOMBRE",
    "first": "1997",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Type de téléphonie",
@@ -17029,7 +17029,7 @@
    ],
    "rows": 3,
    "kb": 2,
-   "modified": "2026-04-01T12:35:48.463Z"
+   "modified": "2026-12-18T18:35:29.279Z"
   },
   {
    "id": "data_i678",
@@ -17882,7 +17882,7 @@
    "freq": "annual",
    "unit": "NOMBRE",
    "first": "2004",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Aéroport",
@@ -17895,7 +17895,7 @@
    ],
    "rows": 72,
    "kb": 12,
-   "modified": "2026-04-22T14:01:09.771Z"
+   "modified": "2026-12-18T18:07:24.450Z"
   },
   {
    "id": "data_i1710",
@@ -17908,7 +17908,7 @@
    "freq": "annual",
    "unit": "NOMBRE",
    "first": "2004",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Aéroport",
@@ -17917,7 +17917,7 @@
    ],
    "rows": 18,
    "kb": 3,
-   "modified": "2026-04-22T13:27:15.071Z"
+   "modified": "2026-12-18T18:21:27.835Z"
   },
   {
    "id": "data_i772",
