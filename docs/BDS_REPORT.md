@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 815/815 indicateurs actualisés
 
-Généré le 2026-12-19T08:01:06.747Z · 815 au total dans le catalogue
+Généré le 2026-12-20T08:13:55.741Z · 815 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -152,23 +152,23 @@ Généré le 2026-12-19T08:01:06.747Z · 815 au total dans le catalogue
 | ✅ | I4483 | Evolution de la superficie fruitière | 2013-2014 → 2023-2024 | 26 séries · 3 Ko |
 | ✅ | I4481 | Evolution de la superficie des agrumes | 2013-2014 → 2023-2024 | 11 séries · 2 Ko |
 | ✅ | I480 | Superficie cultivée des cultures fourragères | 1970-1971 → 2023-2024 | 1 séries · 3 Ko |
-| ✅ | I463 | Superficie laissée en jachère | 1970-1971 → 2016-2017 | 1 séries · 3 Ko |
 | ✅ | I457 | Superficie agricole utile | 1978-1979 → 2024-2025 | 1 séries · 2 Ko |
 | ✅ | I460 | Superficie cultivée des cultures en sous-étages | 1970-1971 → 2016-2017 | 1 séries · 3 Ko |
 | ✅ | I455 | Superficie des plantations denses | 1971 → 2024 | 6 séries · 4 Ko |
-| ✅ | I4341 | Production des principales céréales par région et province (ou préfecture) | 2014-2015 → 2023-2024 | 312 séries · 22 Ko |
-| ✅ | I4342 | Production des principales légumineuses  par région et province (ou préfecture) | 2014-2015 → 2023-2024 | 260 séries · 13 Ko |
-| ✅ | I4392 | Production de cultures oléagineuses  par région et province (ou préfecture) | 2014-2015 → 2023-2024 | 100 séries · 7 Ko |
-| ✅ | I4501 | Evolution de la production  des cultures maraîchères de saison | 2013-2014 → 2023-2024 | 32 séries · 4 Ko |
-| ✅ | I4482 | Evolution de la production fruitière | 2013-2014 → 2023-2024 | 25 séries · 3 Ko |
-| ✅ | I3824 | Evolution de la production des principales céréales | 2015-2016 → 2023-2024 | 9 séries · 2 Ko |
+| ✅ | I463 | Superficie laissée en jachère | 1970-1971 → 2016-2017 | 1 séries · 3 Ko |
+| ✅ | I4341 | Production des principales céréales par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 312 séries · 23 Ko |
+| ✅ | I4342 | Production des principales légumineuses  par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 292 séries · 16 Ko |
+| ✅ | I4392 | Production de cultures oléagineuses  par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 100 séries · 7 Ko |
+| ✅ | I4501 | Evolution de la production  des cultures maraîchères de saison | 2013-2014 → 2024-2025 | 32 séries · 4 Ko |
+| ✅ | I4482 | Evolution de la production fruitière | 2013-2014 → 2024-2025 | 25 séries · 3 Ko |
+| ✅ | I3824 | Evolution de la production des principales céréales | 2015-2016 → 2024-2025 | 9 séries · 2 Ko |
 | ✅ | I465 | Evolution de la production  des agrumes | 1970-1971 → 2023-2024 | 11 séries · 7 Ko |
 | ✅ | I4345 | Effectif du cheptel par région et province (ou préfecture) | 2015 → 2024 | 258 séries · 16 Ko |
 | ✅ | I616 | Effectif des animaux de trait | 1979 → 2024 | 3 séries · 3 Ko |
-| ✅ | I4346 | Evolution des abattages contrôlés (Nombre de têtes en milliers) | 2014 → 2024 | 5 séries · 2 Ko |
-| ✅ | I4347 | Evolution des abattages contrôlés  (Poids de viande obtenue) | 2014 → 2024 | 5 séries · 1 Ko |
-| ✅ | I736 | Production de la viande rouge | 1970 → 2024 | 6 séries · 4 Ko |
-| ✅ | I1247 | Production de la viande blanche | 1970 → 2024 | 3 séries · 3 Ko |
+| ✅ | I4346 | Evolution des abattages contrôlés (Nombre de têtes en milliers) | 2014 → 2025 | 5 séries · 2 Ko |
+| ✅ | I4347 | Evolution des abattages contrôlés  (Poids de viande obtenue) | 2014 → 2025 | 5 séries · 1 Ko |
+| ✅ | I736 | Production de la viande rouge | 1970 → 2025 | 6 séries · 4 Ko |
+| ✅ | I1247 | Production de la viande blanche | 1970 → 2025 | 3 séries · 3 Ko |
 | ✅ | I735 | Production d'oeufs | 1970 → 2024 | 3 séries · 3 Ko |
 | ✅ | I4348 | Evolution de l'exploitation forestière | 2012 → 2024 | 16 séries · 2 Ko |
 | ✅ | I1244 | Production de bois d'œuvre | 1970 → 2024 | 1 séries · 2 Ko |

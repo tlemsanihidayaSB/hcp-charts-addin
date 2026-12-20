@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T08:01:06.745Z",
+ "generatedAt": "2026-12-20T08:13:55.738Z",
  "source": "bds.hcp.ma",
  "count": 815,
  "datasets": [
@@ -5378,7 +5378,7 @@
    "freq": "annual",
    "unit": "Tonnes",
    "first": "2013-2014",
-   "last": "2023-2024",
+   "last": "2024-2025",
    "dims": [
     {
      "name": "Maraîchage de saison",
@@ -5387,7 +5387,7 @@
    ],
    "rows": 32,
    "kb": 4,
-   "modified": "2026-11-11T12:44:27.997Z"
+   "modified": "2026-12-19T18:19:06.965Z"
   },
   {
    "id": "data_i3824",
@@ -5400,7 +5400,7 @@
    "freq": "annual",
    "unit": "Milliers de quintaux",
    "first": "2015-2016",
-   "last": "2023-2024",
+   "last": "2024-2025",
    "dims": [
     {
      "name": "Type de céreale",
@@ -5409,7 +5409,7 @@
    ],
    "rows": 9,
    "kb": 2,
-   "modified": "2026-11-02T16:32:46.184Z"
+   "modified": "2026-12-19T18:51:47.221Z"
   },
   {
    "id": "data_i4482",
@@ -5422,7 +5422,7 @@
    "freq": "annual",
    "unit": "En milliers de tonnes",
    "first": "2013-2014",
-   "last": "2023-2024",
+   "last": "2024-2025",
    "dims": [
     {
      "name": "Type de Fruits",
@@ -5431,7 +5431,7 @@
    ],
    "rows": 25,
    "kb": 3,
-   "modified": "2026-11-03T13:56:33.366Z"
+   "modified": "2026-12-19T18:36:19.555Z"
   },
   {
    "id": "data_i4481",
@@ -5510,7 +5510,7 @@
    "freq": "annual",
    "unit": "Milliers de tonnes",
    "first": "2014",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Type de  bétail destiné à l'abattage",
@@ -5519,7 +5519,7 @@
    ],
    "rows": 5,
    "kb": 1,
-   "modified": "2026-03-03T13:19:38.477Z"
+   "modified": "2026-12-19T20:48:22.485Z"
   },
   {
    "id": "data_i4346",
@@ -5532,7 +5532,7 @@
    "freq": "annual",
    "unit": "Milliers de têtes",
    "first": "2014",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Type de  bétail destiné à l'abattage",
@@ -5541,7 +5541,7 @@
    ],
    "rows": 5,
    "kb": 2,
-   "modified": "2026-11-08T19:50:32.664Z"
+   "modified": "2026-12-19T20:45:08.279Z"
   },
   {
    "id": "data_i735",
@@ -5563,7 +5563,7 @@
    ],
    "rows": 3,
    "kb": 3,
-   "modified": "2026-11-05T12:01:14.994Z"
+   "modified": "2026-12-19T21:04:18.512Z"
   },
   {
    "id": "data_i1243",
@@ -5627,7 +5627,7 @@
    "freq": "annual",
    "unit": "En milliers de quintaux",
    "first": "2014-2015",
-   "last": "2023-2024",
+   "last": "2024-2025",
    "dims": [
     {
      "name": "Régions et Provinces",
@@ -5640,7 +5640,7 @@
    ],
    "rows": 100,
    "kb": 7,
-   "modified": "2026-11-04T11:03:06.644Z"
+   "modified": "2026-12-19T18:06:24.010Z"
   },
   {
    "id": "data_i1242",
@@ -5670,7 +5670,7 @@
    "freq": "annual",
    "unit": "Milliers de tonnes",
    "first": "1970",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Secteur de production (élevage)",
@@ -5679,7 +5679,7 @@
    ],
    "rows": 3,
    "kb": 3,
-   "modified": "2026-11-05T12:45:01.421Z"
+   "modified": "2026-12-19T20:57:40.690Z"
   },
   {
    "id": "data_i736",
@@ -5692,7 +5692,7 @@
    "freq": "annual",
    "unit": "Milliers de tonnes",
    "first": "1970",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Type de viande rouge",
@@ -5701,7 +5701,7 @@
    ],
    "rows": 6,
    "kb": 4,
-   "modified": "2026-11-08T20:02:16.510Z"
+   "modified": "2026-12-19T20:53:07.595Z"
   },
   {
    "id": "data_i1246",
@@ -5736,7 +5736,7 @@
    "freq": "annual",
    "unit": "En milliers de quintaux",
    "first": "2014-2015",
-   "last": "2023-2024",
+   "last": "2024-2025",
    "dims": [
     {
      "name": "Régions et provinces",
@@ -5748,8 +5748,8 @@
     }
    ],
    "rows": 312,
-   "kb": 22,
-   "modified": "2026-11-02T16:05:17.340Z"
+   "kb": 23,
+   "modified": "2026-12-19T14:14:07.914Z"
   },
   {
    "id": "data_i4342",
@@ -5762,20 +5762,20 @@
    "freq": "annual",
    "unit": "En milliers de quintaux",
    "first": "2014-2015",
-   "last": "2023-2024",
+   "last": "2024-2025",
    "dims": [
     {
      "name": "Régions et Provinces",
-     "count": 65
+     "count": 73
     },
     {
      "name": "Type de Légumes",
      "count": 4
     }
    ],
-   "rows": 260,
-   "kb": 13,
-   "modified": "2026-11-04T00:05:14.050Z"
+   "rows": 292,
+   "kb": 16,
+   "modified": "2026-12-19T14:35:18.977Z"
   },
   {
    "id": "data_i457",
