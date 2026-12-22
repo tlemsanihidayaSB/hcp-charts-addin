@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 815/815 indicateurs actualisés
 
-Généré le 2026-12-21T08:53:38.094Z · 815 au total dans le catalogue
+Généré le 2026-12-22T08:52:33.558Z · 815 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -100,10 +100,10 @@ Généré le 2026-12-21T08:53:38.094Z · 815 au total dans le catalogue
 | ✅ | I4275 | Décomposition du PIB aux prix courants (Trimestrielle Base 2014) | T1 2014 → T2 2026 | 9 séries · 6 Ko |
 | ✅ | I2148 | Indice du cout de la vie (Base 100: 1972-73) (210 articles) | 1974 → 1993 | 54 séries · 9 Ko |
 | ✅ | I3981 | Indice des prix à la consommation (Base 100 2017) | 2017 → 2025 | 2744 séries · 186 Ko |
-| ✅ | I4166 | Indice des prix à la consommation (Mensuel) (Base 100 2017) | janv. 2017 → oct. 2026 | 2744 séries · 1743 Ko |
+| ✅ | I4166 | Indice des prix à la consommation (Mensuel) (Base 100 2017) | janv. 2017 → nov. 2026 | 2744 séries · 1758 Ko |
 | ✅ | I1418 | Indice des prix à la production industrielle, énergétique et minière (IPP) (Base 100 :  2010) | 1998 → 2021 | 30 séries · 6 Ko |
 | ✅ | I3670 | Indice des prix à la production (Base 100 2010) | janv. 2011 → déc. 2020 | 4 séries · 7 Ko |
-| ✅ | I4167 | Indice des prix à la production  (Mensuel) Base 100 2018 | janv. 2019 → sept. 2026 | 4 séries · 6 Ko |
+| ✅ | I4167 | Indice des prix à la production  (Mensuel) Base 100 2018 | janv. 2019 → oct. 2026 | 4 séries · 6 Ko |
 | ✅ | I4184 | Importations mensuelles par groupement d'utilisation en quantité | janv. 2014 → déc. 2025 | 10 séries · 12 Ko |
 | ✅ | I4185 | Importations mensuelles par groupement d'utilisation en valeur | janv. 2014 → déc. 2025 | 10 séries · 13 Ko |
 | ✅ | I2089 | Importations par groupement d'utilisation en quantité | 1998 → 2024 | 10 séries · 3 Ko |
@@ -149,7 +149,7 @@ Généré le 2026-12-21T08:53:38.094Z · 815 au total dans le catalogue
 | ✅ | I4343 | Superficie cultivée des principales céréales par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 312 séries · 21 Ko |
 | ✅ | I4344 | Superficie cultivée des principales légumineuses par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 268 séries · 17 Ko |
 | ✅ | I4521 | Evolution de la superficie des cultures maraîchères de saison | 2013-2014 → 2024-2025 | 32 séries · 4 Ko |
-| ✅ | I4483 | Evolution de la superficie fruitière | 2013-2014 → 2023-2024 | 26 séries · 3 Ko |
+| ✅ | I4483 | Evolution de la superficie fruitière | 2013-2014 → 2024-2025 | 26 séries · 3 Ko |
 | ✅ | I4481 | Evolution de la superficie des agrumes | 2013-2014 → 2023-2024 | 11 séries · 2 Ko |
 | ✅ | I480 | Superficie cultivée des cultures fourragères | 1970-1971 → 2023-2024 | 1 séries · 3 Ko |
 | ✅ | I457 | Superficie agricole utile | 1978-1979 → 2024-2025 | 1 séries · 2 Ko |
@@ -170,7 +170,7 @@ Généré le 2026-12-21T08:53:38.094Z · 815 au total dans le catalogue
 | ✅ | I736 | Production de la viande rouge | 1970 → 2025 | 6 séries · 4 Ko |
 | ✅ | I1247 | Production de la viande blanche | 1970 → 2025 | 3 séries · 3 Ko |
 | ✅ | I735 | Production d'oeufs | 1970 → 2024 | 3 séries · 3 Ko |
-| ✅ | I4348 | Evolution de l'exploitation forestière | 2012 → 2024 | 16 séries · 2 Ko |
+| ✅ | I4348 | Evolution de l'exploitation forestière | 2012 → 2025 | 16 séries · 2 Ko |
 | ✅ | I1244 | Production de bois d'œuvre | 1970 → 2024 | 1 séries · 2 Ko |
 | ✅ | I1243 | Production de bois d'industrie | 1970 → 2024 | 1 séries · 2 Ko |
 | ✅ | I1245 | Production de bois de feu | 1973 → 2024 | 1 séries · 2 Ko |

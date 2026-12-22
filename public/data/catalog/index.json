@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T08:53:38.092Z",
+ "generatedAt": "2026-12-22T08:52:33.556Z",
  "source": "bds.hcp.ma",
  "count": 815,
  "datasets": [
@@ -5334,7 +5334,7 @@
    "freq": "annual",
    "unit": "1000 m3/1000 stères/Tonne",
    "first": "2012",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Type de bois",
@@ -5343,7 +5343,7 @@
    ],
    "rows": 16,
    "kb": 2,
-   "modified": "2026-11-06T21:53:37.277Z"
+   "modified": "2026-12-21T13:17:23.994Z"
   },
   {
    "id": "data_i465",
@@ -5488,7 +5488,7 @@
    "freq": "annual",
    "unit": "En  milliers d'hectares",
    "first": "2013-2014",
-   "last": "2023-2024",
+   "last": "2024-2025",
    "dims": [
     {
      "name": "Type de fruits",
@@ -5497,7 +5497,7 @@
    ],
    "rows": 26,
    "kb": 3,
-   "modified": "2026-11-03T15:30:42.944Z"
+   "modified": "2026-12-21T14:59:58.223Z"
   },
   {
    "id": "data_i4347",
@@ -9511,7 +9511,7 @@
    "freq": "monthly",
    "unit": "Indice",
    "first": "janv. 2017",
-   "last": "oct. 2026",
+   "last": "nov. 2026",
    "dims": [
     {
      "name": "Villes",
@@ -9523,8 +9523,8 @@
     }
    ],
    "rows": 2744,
-   "kb": 1743,
-   "modified": "2026-11-20T11:50:00.077Z"
+   "kb": 1758,
+   "modified": "2026-12-21T12:03:49.548Z"
   },
   {
    "id": "data_i4167",
@@ -9537,7 +9537,7 @@
    "freq": "monthly",
    "unit": "Indice",
    "first": "janv. 2019",
-   "last": "sept. 2026",
+   "last": "oct. 2026",
    "dims": [
     {
      "name": "Secteurs",
@@ -9546,7 +9546,7 @@
    ],
    "rows": 4,
    "kb": 6,
-   "modified": "2026-11-02T14:41:25.017Z"
+   "modified": "2026-12-21T12:09:03.332Z"
   },
   {
    "id": "data_i3670",
