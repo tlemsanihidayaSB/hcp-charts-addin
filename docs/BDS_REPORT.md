@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 815/815 indicateurs actualisés
 
-Généré le 2026-12-22T08:52:33.558Z · 815 au total dans le catalogue
+Généré le 2026-12-23T08:47:22.492Z · 815 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -151,7 +151,7 @@ Généré le 2026-12-22T08:52:33.558Z · 815 au total dans le catalogue
 | ✅ | I4521 | Evolution de la superficie des cultures maraîchères de saison | 2013-2014 → 2024-2025 | 32 séries · 4 Ko |
 | ✅ | I4483 | Evolution de la superficie fruitière | 2013-2014 → 2024-2025 | 26 séries · 3 Ko |
 | ✅ | I4481 | Evolution de la superficie des agrumes | 2013-2014 → 2023-2024 | 11 séries · 2 Ko |
-| ✅ | I480 | Superficie cultivée des cultures fourragères | 1970-1971 → 2023-2024 | 1 séries · 3 Ko |
+| ✅ | I480 | Superficie cultivée des cultures fourragères | 1970-1971 → 2025-2026 | 1 séries · 3 Ko |
 | ✅ | I457 | Superficie agricole utile | 1978-1979 → 2024-2025 | 1 séries · 2 Ko |
 | ✅ | I460 | Superficie cultivée des cultures en sous-étages | 1970-1971 → 2016-2017 | 1 séries · 3 Ko |
 | ✅ | I455 | Superficie des plantations denses | 1971 → 2024 | 6 séries · 4 Ko |
@@ -186,7 +186,7 @@ Généré le 2026-12-22T08:52:33.558Z · 815 au total dans le catalogue
 | ✅ | 1627_1 | Evolution de la flotte de pêche côtière et artisanale immatriculée: Tonnage en jauge brute des bateaux | 2014 → 2024 | 8 séries · 2 Ko |
 | ✅ | 1627-2 | Evolution de la flotte de pêche côtière et artisanale immatriculée:  Nombre de bateaux | 2014 → 2024 | 8 séries · 1 Ko |
 | ✅ | I843 | Evolution de la quantité de la  pêche maritime | 1996 → 2024 | 3 séries · 2 Ko |
-| ✅ | I4441 | Evolution des débarquements des produits de la pêche côtière et artisanale par région et par port | 2014 → 2024 | 53 séries · 6 Ko |
+| ✅ | I4441 | Evolution des débarquements des produits de la pêche côtière et artisanale par région et par port | 2014 → 2025 | 53 séries · 6 Ko |
 | ✅ | I4442 | Evolution des débarquements des produits de la pêche côtière et artisanale par région  et par port (Valeur) | 2012 → 2024 | 53 séries · 7 Ko |
 | ✅ | I844 | Evolution de la valeur de la pêche maritime | 1996 → 2024 | 3 séries · 2 Ko |
 | ✅ | I1392 | Production en quantité des produits miniers | 2012 → 2024 | 13 séries · 2 Ko |

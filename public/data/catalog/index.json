@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T08:52:33.556Z",
+ "generatedAt": "2026-12-23T08:47:22.484Z",
  "source": "bds.hcp.ma",
  "count": 815,
  "datasets": [
@@ -5822,11 +5822,11 @@
    "freq": "annual",
    "unit": "MILLIERS DE HA",
    "first": "1970-1971",
-   "last": "2023-2024",
+   "last": "2025-2026",
    "dims": [],
    "rows": 1,
    "kb": 3,
-   "modified": "2026-03-11T11:49:46.715Z"
+   "modified": "2026-12-22T11:07:09.146Z"
   },
   {
    "id": "data_i4343",
@@ -9463,7 +9463,7 @@
    "freq": "annual",
    "unit": "TONNE",
    "first": "2014",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Port de pêche",
@@ -9472,7 +9472,7 @@
    ],
    "rows": 53,
    "kb": 6,
-   "modified": "2026-11-07T00:07:44.113Z"
+   "modified": "2026-12-22T11:40:42.813Z"
   },
   {
    "id": "data_i3981",
