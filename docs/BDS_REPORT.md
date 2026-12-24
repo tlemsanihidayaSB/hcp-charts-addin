@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 815/815 indicateurs actualisés
 
-Généré le 2026-12-23T08:47:22.492Z · 815 au total dans le catalogue
+Généré le 2026-12-24T08:54:10.504Z · 815 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -40,13 +40,13 @@ Généré le 2026-12-23T08:47:22.492Z · 815 au total dans le catalogue
 | ✅ | I1488 | taux de fécondité des adolescentes (15-19 ans) | 2014 → 2024 | 3 séries · 1 Ko |
 | ✅ | I2788 | Taux de prévalence contraceptive | 1960 → 2018 | 3 séries · 1 Ko |
 | ✅ | I8045 | Indice synthétique de fécondité des femmes par région | 2014 → 2024 | 13 séries · 1 Ko |
+| ✅ | I2831 | Quotient de mortalité néonatale | 1988 → 2018 | 9 séries · 1 Ko |
 | ✅ | I4233 | Demandes enregistrées de mariage  des mineurs | 2013 → 2024 | 3 séries · 1 Ko |
 | ✅ | I8023 | Indice synthétique de fécondité par milieu | 2014 → 2024 | 3 séries · 1 Ko |
 | ✅ | I2789 | Age moyen au premier mariage  | 1960 → 2024 | 6 séries · 1 Ko |
 | ✅ | I2820 | Jeunes célibataires  | 1994 → 2024 | 27 séries · 2 Ko |
 | ✅ | I2822 | Parités moyennes des femmes âgées de 45-49 ans | 1994 → 2024 | 3 séries · 1 Ko |
 | ✅ | I2830 | Quotient de mortalité infantile | 1988 → 2018 | 9 séries · 1 Ko |
-| ✅ | I2831 | Quotient de mortalité néonatale | 1988 → 2018 | 9 séries · 1 Ko |
 | ✅ | I2837 | Taux d'analphabétisme | 1994 → 2024 | 9 séries · 1 Ko |
 | ✅ | I2838 | Taux de célibat à 55 ans | 1994 → 2024 | 9 séries · 1 Ko |
 | ✅ | I2839 | Taux de scolarisation | 1994 → 2024 | 9 séries · 1 Ko |
@@ -279,7 +279,7 @@ Généré le 2026-12-23T08:47:22.492Z · 815 au total dans le catalogue
 | ✅ | I254 | Nombre d'hôpitaux provinciaux | 1981 → 2024 | 1 séries · 1 Ko |
 | ✅ | I253 | Nombre d'hôpitaux de proximité | 1981 → 2025 | 1 séries · 1 Ko |
 | ✅ | I4321 | Répartition des lits par catégorie d'hôpital | 2019 → 2025 | 9 séries · 1 Ko |
-| ✅ | NLFC2 | Nombre de lits fonctionnels par catégorie Hôpital et par région et province | 2019 → 2025 | 198 séries · 10 Ko |
+| ✅ | NLFC2 | Nombre de lits fonctionnels par catégorie Hôpital et par région et province | 2019 → 2025 | 198 séries · 11 Ko |
 | ✅ | NLFD | Nombre de lits fonctionnels par Discipline et par région et province | 2019 → 2025 | 1324 séries · 53 Ko |
 | ✅ | I235 | Nombre de cliniques privées | 1970 → 2025 | 1 séries · 1 Ko |
 | ✅ | I629 | Nombre de médecins | 1970 → 2025 | 9 séries · 5 Ko |
@@ -530,7 +530,7 @@ Généré le 2026-12-23T08:47:22.492Z · 815 au total dans le catalogue
 | ✅ | I594 | Pollution provenant du littoral vers la côte Méditerranéenne (Secteur domestique) | 1997 → 2007 | 19 séries · 1 Ko |
 | ✅ | I578 | POLLUTION DES INDUS DU LITTORAL MEDITERRANEEN | 1997 → 2007 | 4 séries · 1 Ko |
 | ✅ | I489 | Nombre d'abonnés | 1999 → 2012 | 3 séries · 1 Ko |
-| ✅ | I579 | ACTIVITES DES REGIES DE DISTRIBUTION D'EAU | 2004 → 2005 | 24 séries · 1 Ko |
+| ✅ | I579 | ACTIVITES DES REGIES DE DISTRIBUTION D'EAU | 2004 → 2005 | 24 séries · 2 Ko |
 | ✅ | I495 | PRODUCTION D'EAU SUPERFICIELLE | 2001 → 2008 | 32 séries · 3 Ko |
 | ✅ | I488 | ACTIVITE DE L'ONEP/PRODUCTION | 1999 → 2013 | 54 séries · 6 Ko |
 | ✅ | I357 | ACTIVITE DE L'ONEP/VENTES | 1999 → 2013 | 100 séries · 10 Ko |
