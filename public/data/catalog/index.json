@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T08:54:10.502Z",
+ "generatedAt": "2026-12-25T09:16:44.243Z",
  "source": "bds.hcp.ma",
  "count": 815,
  "datasets": [
@@ -5286,7 +5286,7 @@
    "freq": "annual",
    "unit": "Milliers de têtes",
    "first": "1979",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Animaux de trait",
@@ -5295,7 +5295,7 @@
    ],
    "rows": 3,
    "kb": 3,
-   "modified": "2026-11-26T12:23:49.837Z"
+   "modified": "2026-12-24T11:13:37.578Z"
   },
   {
    "id": "data_i4345",

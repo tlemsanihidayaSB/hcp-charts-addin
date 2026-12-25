@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 815/815 indicateurs actualisés
 
-Généré le 2026-12-24T08:54:10.504Z · 815 au total dans le catalogue
+Généré le 2026-12-25T09:16:44.247Z · 815 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -164,7 +164,7 @@ Généré le 2026-12-24T08:54:10.504Z · 815 au total dans le catalogue
 | ✅ | I3824 | Evolution de la production des principales céréales | 2015-2016 → 2024-2025 | 9 séries · 2 Ko |
 | ✅ | I465 | Evolution de la production  des agrumes | 1970-1971 → 2023-2024 | 11 séries · 7 Ko |
 | ✅ | I4345 | Effectif du cheptel par région et province (ou préfecture) | 2015 → 2024 | 258 séries · 16 Ko |
-| ✅ | I616 | Effectif des animaux de trait | 1979 → 2024 | 3 séries · 3 Ko |
+| ✅ | I616 | Effectif des animaux de trait | 1979 → 2025 | 3 séries · 3 Ko |
 | ✅ | I4346 | Evolution des abattages contrôlés (Nombre de têtes en milliers) | 2014 → 2025 | 5 séries · 2 Ko |
 | ✅ | I4347 | Evolution des abattages contrôlés  (Poids de viande obtenue) | 2014 → 2025 | 5 séries · 1 Ko |
 | ✅ | I736 | Production de la viande rouge | 1970 → 2025 | 6 séries · 4 Ko |
