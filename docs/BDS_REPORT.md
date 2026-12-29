@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 815/815 indicateurs actualisés
 
-Généré le 2026-12-28T10:14:34.486Z · 815 au total dans le catalogue
+Généré le 2026-12-29T09:31:27.681Z · 815 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -488,8 +488,8 @@ Généré le 2026-12-28T10:14:34.486Z · 815 au total dans le catalogue
 | ✅ | I2141 | Valeur prévue (Adc type Marocaine)  | 1995 → 1996 | 8 séries · 1 Ko |
 | ✅ | I2142 | Valeur prévue (Adc type Marocaine, délivrées aux Marocains) | 1995 → 1996 | 8 séries · 1 Ko |
 | ✅ | I3751 | Occupation des  piéces par les ménages | 2015 → 2023 | 28 séries · 3 Ko |
-| ✅ | I1662 | Puissance totale installée au maroc | 1970 → 2024 | 1 séries · 2 Ko |
-| ✅ | I1661 | Puissance installée par L'O.N.E | 1971 → 2024 | 4 séries · 3 Ko |
+| ✅ | I1662 | Puissance totale installée au maroc | 1970 → 2025 | 1 séries · 3 Ko |
+| ✅ | I1661 | Puissance installée par L'O.N.E | 1971 → 2025 | 4 séries · 3 Ko |
 | ✅ | I1689 | Longueur des lignes de transport d’électricité  | 1970 → 2024 | 7 séries · 4 Ko |
 | ✅ | I1682 | Longueur des lignes de transport d'électricité à haute tension | 1970 → 2024 | 1 séries · 2 Ko |
 | ✅ | I1681 | Voltage Haute et moyenne tension | 1999 → 2024 | 1 séries · 1 Ko |

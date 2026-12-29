@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T10:14:34.484Z",
+ "generatedAt": "2026-12-29T09:31:27.679Z",
  "source": "bds.hcp.ma",
  "count": 815,
  "datasets": [
@@ -12482,9 +12482,9 @@
    "subSubject": "Electricité",
    "keywords": "",
    "freq": "annual",
-   "unit": "MILLIONS DE WATTS",
+   "unit": "Mega Watt",
    "first": "1971",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Origine d'électricité",
@@ -12493,7 +12493,7 @@
    ],
    "rows": 4,
    "kb": 3,
-   "modified": "2026-04-14T09:42:00.647Z"
+   "modified": "2026-12-28T15:24:56.900Z"
   },
   {
    "id": "data_i614",
@@ -12526,13 +12526,13 @@
    "subSubject": "Electricité",
    "keywords": "",
    "freq": "annual",
-   "unit": "MILLIONS DE WATTS",
+   "unit": "Mega Watt",
    "first": "1970",
-   "last": "2024",
+   "last": "2025",
    "dims": [],
    "rows": 1,
-   "kb": 2,
-   "modified": "2026-03-18T12:49:30.987Z"
+   "kb": 3,
+   "modified": "2026-12-28T14:43:05.643Z"
   },
   {
    "id": "data_i1681",
