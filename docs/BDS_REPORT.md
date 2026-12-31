@@ -1,6 +1,6 @@
-# Base de données statistiques HCP — 815/815 indicateurs actualisés
+# Base de données statistiques HCP — 819/819 indicateurs actualisés
 
-Généré le 2026-12-29T09:31:27.681Z · 815 au total dans le catalogue
+Généré le 2026-12-31T09:23:51.430Z · 819 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -156,6 +156,8 @@ Généré le 2026-12-29T09:31:27.681Z · 815 au total dans le catalogue
 | ✅ | I460 | Superficie cultivée des cultures en sous-étages | 1970-1971 → 2016-2017 | 1 séries · 3 Ko |
 | ✅ | I455 | Superficie des plantations denses | 1971 → 2024 | 6 séries · 4 Ko |
 | ✅ | I463 | Superficie laissée en jachère | 1970-1971 → 2016-2017 | 1 séries · 3 Ko |
+| ✅ | AG4343 | Evolution de la superficie   des céréales par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 80 séries · 7 Ko |
+| ✅ | AG1479 | Evolution de la superficie des légumineuses par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 74 séries · 6 Ko |
 | ✅ | I4341 | Production des principales céréales par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 312 séries · 23 Ko |
 | ✅ | I4342 | Production des principales légumineuses  par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 292 séries · 16 Ko |
 | ✅ | I4392 | Production de cultures oléagineuses  par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 100 séries · 7 Ko |
@@ -163,6 +165,8 @@ Généré le 2026-12-29T09:31:27.681Z · 815 au total dans le catalogue
 | ✅ | I4482 | Evolution de la production fruitière | 2013-2014 → 2024-2025 | 25 séries · 3 Ko |
 | ✅ | I3824 | Evolution de la production des principales céréales | 2015-2016 → 2024-2025 | 9 séries · 2 Ko |
 | ✅ | I465 | Evolution de la production  des agrumes | 1970-1971 → 2023-2024 | 11 séries · 7 Ko |
+| ✅ | AG4143 | Evolution  de la production  des céréales par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 80 séries · 8 Ko |
+| ✅ | AG4342 | Evolution de la production des légumineuses par région et province (ou préfecture) | 2014-2015 → 2024-2025 | 74 séries · 6 Ko |
 | ✅ | I4345 | Effectif du cheptel par région et province (ou préfecture) | 2015 → 2024 | 258 séries · 16 Ko |
 | ✅ | I616 | Effectif des animaux de trait | 1979 → 2025 | 3 séries · 3 Ko |
 | ✅ | I4346 | Evolution des abattages contrôlés (Nombre de têtes en milliers) | 2014 → 2025 | 5 séries · 2 Ko |
