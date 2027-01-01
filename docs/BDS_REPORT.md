@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 819/819 indicateurs actualisés
 
-Généré le 2026-12-31T09:23:51.430Z · 819 au total dans le catalogue
+Généré le 2027-01-01T09:54:10.160Z · 819 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -306,10 +306,10 @@ Généré le 2026-12-31T09:23:51.430Z · 819 au total dans le catalogue
 | ✅ | I3241 | Nombre de cas de maladies  signalés dans les formations sanitaires publiques | 2012 → 2024 | 15 séries · 2 Ko |
 | ✅ | I4365 | Vaccination des enfants de moins de 5 ans. | 2016 → 2024 | 24 séries · 3 Ko |
 | ✅ | I5550 | Vaccination des enfants de moins de 5 ans par région et province | 2016 → 2024 | 570 séries · 33 Ko |
-| ✅ | I1487 | Quotient de prévalence contraceptive | 2011 → 2018 | 3 séries · 1 Ko |
-| ✅ | I1484 | Quotient de mortalité infanto juvénile | 2011 → 2018 | 3 séries · 1 Ko |
-| ✅ | I1483 | Quotient de mortalité infantile | 2011 → 2018 | 3 séries · 1 Ko |
-| ✅ | I1482 | Taux de mortalité maternelle | 2015 → 2015 | 3 séries · 1 Ko |
+| ✅ | I1487 | Quotient de prévalence contraceptive | 2011 → 2026 | 3 séries · 1 Ko |
+| ✅ | I1484 | Quotient de mortalité infanto juvénile | 2011 → 2026 | 3 séries · 1 Ko |
+| ✅ | I1483 | Quotient de mortalité infantile | 2011 → 2026 | 3 séries · 1 Ko |
+| ✅ | I1482 | Taux de mortalité maternelle | 2015 → 2025 | 3 séries · 1 Ko |
 | ✅ | I1454 | Nombre de vaccins | 2012 → 2015 | 7 séries · 1 Ko |
 | ✅ | I1822 | Evolution du budget du MS par composantes budgétaires (en milliers de Dh) | 2004 → 2024 | 5 séries · 2 Ko |
 | ✅ | I24 | Nombre de magistrats | 2003 → 2024 | 51 séries · 7 Ko |

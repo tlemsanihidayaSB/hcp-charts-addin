@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:23:51.427Z",
+ "generatedAt": "2027-01-01T09:54:10.157Z",
  "source": "bds.hcp.ma",
  "count": 819,
  "datasets": [
@@ -4932,7 +4932,7 @@
    "freq": "annual",
    "unit": "POUR MILLE",
    "first": "2011",
-   "last": "2018",
+   "last": "2026",
    "dims": [
     {
      "name": "Milieu de résidence",
@@ -4941,7 +4941,7 @@
    ],
    "rows": 3,
    "kb": 1,
-   "modified": "2019-12-15T07:30:00.000Z"
+   "modified": "2026-12-30T10:54:58.574Z"
   },
   {
    "id": "data_i1484",
@@ -4954,7 +4954,7 @@
    "freq": "annual",
    "unit": "POUR MILLE",
    "first": "2011",
-   "last": "2018",
+   "last": "2026",
    "dims": [
     {
      "name": "Milieu de résidence",
@@ -4963,7 +4963,7 @@
    ],
    "rows": 3,
    "kb": 1,
-   "modified": "2019-12-15T07:30:00.000Z"
+   "modified": "2026-12-30T10:56:54.040Z"
   },
   {
    "id": "data_i1487",
@@ -4976,7 +4976,7 @@
    "freq": "annual",
    "unit": "POUR MILLE",
    "first": "2011",
-   "last": "2018",
+   "last": "2026",
    "dims": [
     {
      "name": "Milieu de résidence",
@@ -4985,7 +4985,7 @@
    ],
    "rows": 3,
    "kb": 1,
-   "modified": "2019-12-15T07:30:00.000Z"
+   "modified": "2026-12-30T10:54:19.149Z"
   },
   {
    "id": "data_i4321",
@@ -5042,7 +5042,7 @@
    "freq": "annual",
    "unit": "Pour 100,000 naissances vivantes",
    "first": "2015",
-   "last": "2015",
+   "last": "2025",
    "dims": [
     {
      "name": "Milieu de résidence",
@@ -5051,7 +5051,7 @@
    ],
    "rows": 3,
    "kb": 1,
-   "modified": "2016-12-15T07:30:00.000Z"
+   "modified": "2026-12-30T10:53:15.917Z"
   },
   {
    "id": "data_i418",
