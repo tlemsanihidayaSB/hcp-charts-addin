@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 819/819 indicateurs actualisés
 
-Généré le 2027-01-01T09:54:10.160Z · 819 au total dans le catalogue
+Généré le 2027-01-02T09:16:02.371Z · 819 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
